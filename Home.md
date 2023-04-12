@@ -1,6 +1,6 @@
 Welcome to the Ares Productions Investor-Relations wiki!
 
-This document has been updates on April 11, 2023.
+This document has been updated on April 12, 2023.
 
 Any questions can be directed directly to Alec Peters at:
 
